@@ -1,0 +1,2 @@
+import fs from 'node:fs';import path from 'node:path';import {spawnSync} from 'node:child_process';
+console.log('Node:',process.version);console.log('Platform:',process.platform,process.arch);const assets=path.resolve(process.env.ATOZ_ASSETS_DIR||'../AtoZ-Brand-Assets');console.log('Brand assets:',fs.existsSync(path.join(assets,'MANIFEST.sha256'))?'OK':'NOT FOUND',assets);console.log('FFmpeg (optional at this stage):',spawnSync('ffmpeg',['-version'],{stdio:'ignore'}).status===0?'OK':'not found');

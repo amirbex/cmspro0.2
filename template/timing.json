@@ -1,0 +1,74 @@
+[
+  {
+    "start": 0.04,
+    "end": 6.5184,
+    "text": "در دنیای غذا و نوشیدنی، یک ایده چطور به تصمیمی بهتر می‌رسد؟",
+    "file": "01-fnb.wav",
+    "fromFrame": 0,
+    "durationFrames": 183
+  },
+  {
+    "start": 7.665,
+    "end": 12.105,
+    "text": "در چشم‌انداز ای تو زد، شش بخش کنار هم قرار می‌گیرند.",
+    "file": "approved-source/02.wav",
+    "fromFrame": 183,
+    "durationFrames": 134
+  },
+  {
+    "start": 13.2483,
+    "end": 16.8593,
+    "text": "مگزین، برای مرور ایده‌ها و تحلیل‌ها.",
+    "file": "approved-source/03.wav",
+    "fromFrame": 317,
+    "durationFrames": 114
+  },
+  {
+    "start": 17.9983,
+    "end": 22.2275,
+    "text": "لایبرری، برای جست‌وجوی منابع و راهنماها.",
+    "file": "approved-source/04.wav",
+    "fromFrame": 431,
+    "durationFrames": 128
+  },
+  {
+    "start": 23.3317,
+    "end": 26.446,
+    "text": "آکادمی، برای آموزش گام به گام.",
+    "file": "approved-source/05.wav",
+    "fromFrame": 559,
+    "durationFrames": 102
+  },
+  {
+    "start": 27.5817,
+    "end": 32.0961,
+    "text": "کلکیولیتورز، برای درک عددها و سناریوها.",
+    "file": "approved-source/06.wav",
+    "fromFrame": 661,
+    "durationFrames": 135
+  },
+  {
+    "start": 33.2067,
+    "end": 37.247,
+    "text": "ای آی، برای شناخت کاربردهای هوش مصنوعی.",
+    "file": "approved-source/07.wav",
+    "fromFrame": 796,
+    "durationFrames": 124
+  },
+  {
+    "start": 38.3733,
+    "end": 42.3373,
+    "text": "سولوشنز، برای کاوش راهکارهای کسب‌وکار.",
+    "file": "approved-source/08.wav",
+    "fromFrame": 920,
+    "durationFrames": 122
+  },
+  {
+    "start": 43.4567,
+    "end": 48.9035,
+    "text": "برای پیدا کردن نقطهٔ شروع، به سایت ای تو زد سر بزنید.",
+    "file": "approved-source/09.wav",
+    "fromFrame": 1042,
+    "durationFrames": 158
+  }
+]

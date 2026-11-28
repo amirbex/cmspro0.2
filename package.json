@@ -1,0 +1,29 @@
+{
+  "name": "atozmedia",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server/start.mjs",
+    "start": "node server/start.mjs",
+    "build": "vite build",
+    "doctor": "node server/doctor.mjs",
+    "test": "node tests/run.mjs && node tests/render-test.mjs && node tests/template-test.mjs"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/player": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "@vitejs/plugin-react": "4.3.4",
+    "archiver": "7.0.1",
+    "lucide-react": "0.468.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.547",
+    "vite": "5.4.21"
+  }
+}

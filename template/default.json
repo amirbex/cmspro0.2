@@ -1,0 +1,866 @@
+{
+  "version": 1,
+  "captionStyle": "word",
+  "scenes": [
+    {
+      "name": "پرسش آغازین",
+      "title": "از یک ایده",
+      "highlight": "تا یک تصمیم",
+      "description": "مسیر از کجا شروع می‌شود؟",
+      "tag": "دنیای غذا و نوشیدنی",
+      "logo": "parent",
+      "logoMotion": "fade",
+      "positions": {
+        "logo": {
+          "x": 0,
+          "y": 0
+        },
+        "title": {
+          "x": 0,
+          "y": 0
+        },
+        "description": {
+          "x": 0,
+          "y": 0
+        },
+        "graphic": {
+          "x": 0,
+          "y": 0
+        },
+        "caption": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "visibility": {
+        "logo": true,
+        "title": true,
+        "description": true,
+        "graphic": true,
+        "caption": true
+      }
+    },
+    {
+      "name": "معرفی مجموعه",
+      "title": "یک مجموعه،",
+      "highlight": "شش مسیر",
+      "description": "از شناخت تا یادگیری و راهکار",
+      "tag": "",
+      "logo": "parent",
+      "logoMotion": "fade",
+      "positions": {
+        "logo": {
+          "x": 0,
+          "y": 0
+        },
+        "title": {
+          "x": 0,
+          "y": 0
+        },
+        "description": {
+          "x": 0,
+          "y": 0
+        },
+        "graphic": {
+          "x": 0,
+          "y": 0
+        },
+        "caption": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "visibility": {
+        "logo": true,
+        "title": true,
+        "description": true,
+        "graphic": true,
+        "caption": true
+      }
+    },
+    {
+      "name": "مگزین",
+      "title": "ایده و تحلیل",
+      "highlight": "",
+      "description": "نگاهی تازه به موضوعات",
+      "tag": "مگزین",
+      "logo": "Magazine",
+      "logoMotion": "fade",
+      "positions": {
+        "logo": {
+          "x": 0,
+          "y": 0
+        },
+        "title": {
+          "x": 0,
+          "y": 0
+        },
+        "description": {
+          "x": 0,
+          "y": 0
+        },
+        "graphic": {
+          "x": 0,
+          "y": 0
+        },
+        "caption": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "visibility": {
+        "logo": true,
+        "title": true,
+        "description": true,
+        "graphic": true,
+        "caption": true
+      }
+    },
+    {
+      "name": "لایبرری",
+      "title": "منابع و راهنما",
+      "highlight": "",
+      "description": "مسیر روشن‌تر برای شناخت",
+      "tag": "لایبرری",
+      "logo": "Library",
+      "logoMotion": "fade",
+      "positions": {
+        "logo": {
+          "x": 0,
+          "y": 0
+        },
+        "title": {
+          "x": 0,
+          "y": 0
+        },
+        "description": {
+          "x": 0,
+          "y": 0
+        },
+        "graphic": {
+          "x": 0,
+          "y": 0
+        },
+        "caption": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "visibility": {
+        "logo": true,
+        "title": true,
+        "description": true,
+        "graphic": true,
+        "caption": true
+      }
+    },
+    {
+      "name": "آکادمی",
+      "title": "یادگیری",
+      "highlight": "",
+      "description": "گام به گام رو به جلو",
+      "tag": "آکادمی",
+      "logo": "Academy",
+      "logoMotion": "fade",
+      "positions": {
+        "logo": {
+          "x": 0,
+          "y": 0
+        },
+        "title": {
+          "x": 0,
+          "y": 0
+        },
+        "description": {
+          "x": 0,
+          "y": 0
+        },
+        "graphic": {
+          "x": 0,
+          "y": 0
+        },
+        "caption": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "visibility": {
+        "logo": true,
+        "title": true,
+        "description": true,
+        "graphic": true,
+        "caption": true
+      }
+    },
+    {
+      "name": "محاسبه‌گرها",
+      "title": "عدد و سناریو",
+      "highlight": "",
+      "description": "دید دقیق‌تر به تصمیم‌ها",
+      "tag": "محاسبه‌گرها",
+      "logo": "Calculators",
+      "logoMotion": "fade",
+      "positions": {
+        "logo": {
+          "x": 0,
+          "y": 0
+        },
+        "title": {
+          "x": 0,
+          "y": 0
+        },
+        "description": {
+          "x": 0,
+          "y": 0
+        },
+        "graphic": {
+          "x": 0,
+          "y": 0
+        },
+        "caption": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "visibility": {
+        "logo": true,
+        "title": true,
+        "description": true,
+        "graphic": true,
+        "caption": true
+      }
+    },
+    {
+      "name": "هوش مصنوعی",
+      "title": "از مفهوم تا امکان",
+      "highlight": "",
+      "description": "نگاهی به کاربردهای AI",
+      "tag": "هوش مصنوعی",
+      "logo": "AI",
+      "logoMotion": "fade",
+      "positions": {
+        "logo": {
+          "x": 0,
+          "y": 0
+        },
+        "title": {
+          "x": 0,
+          "y": 0
+        },
+        "description": {
+          "x": 0,
+          "y": 0
+        },
+        "graphic": {
+          "x": 0,
+          "y": 0
+        },
+        "caption": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "visibility": {
+        "logo": true,
+        "title": true,
+        "description": true,
+        "graphic": true,
+        "caption": true
+      }
+    },
+    {
+      "name": "راهکارها",
+      "title": "راهکار کسب‌وکار",
+      "highlight": "",
+      "description": "از شناخت مسئله تا راهکار",
+      "tag": "راهکارها",
+      "logo": "Solutions",
+      "logoMotion": "fade",
+      "positions": {
+        "logo": {
+          "x": 0,
+          "y": 0
+        },
+        "title": {
+          "x": 0,
+          "y": 0
+        },
+        "description": {
+          "x": 0,
+          "y": 0
+        },
+        "graphic": {
+          "x": 0,
+          "y": 0
+        },
+        "caption": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "visibility": {
+        "logo": true,
+        "title": true,
+        "description": true,
+        "graphic": true,
+        "caption": true
+      }
+    },
+    {
+      "name": "دعوت به اقدام",
+      "title": "مسیر بعدی را",
+      "highlight": "پیدا کن",
+      "description": "شش بخش، یک نقطه شروع",
+      "tag": "",
+      "logo": "parent",
+      "logoMotion": "fade",
+      "positions": {
+        "logo": {
+          "x": 0,
+          "y": 0
+        },
+        "title": {
+          "x": 0,
+          "y": 0
+        },
+        "description": {
+          "x": 0,
+          "y": 0
+        },
+        "graphic": {
+          "x": 0,
+          "y": 0
+        },
+        "caption": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "visibility": {
+        "logo": false,
+        "title": true,
+        "description": true,
+        "graphic": true,
+        "caption": true
+      }
+    }
+  ],
+  "words": [
+    {
+      "scene": 0,
+      "groups": [
+        {
+          "start": 0.04,
+          "end": 2.88,
+          "words": [
+            {
+              "text": "در",
+              "start": 0.04,
+              "end": 0.5
+            },
+            {
+              "text": "دنیای",
+              "start": 0.5,
+              "end": 1.28
+            },
+            {
+              "text": "غذا",
+              "start": 1.28,
+              "end": 1.56
+            },
+            {
+              "text": "و",
+              "start": 1.56,
+              "end": 1.74
+            },
+            {
+              "text": "نوشیدنی،",
+              "start": 1.74,
+              "end": 2.88
+            }
+          ]
+        },
+        {
+          "start": 2.88,
+          "end": 6.48,
+          "words": [
+            {
+              "text": "یک",
+              "start": 2.88,
+              "end": 3.32
+            },
+            {
+              "text": "ایده",
+              "start": 3.32,
+              "end": 4.1
+            },
+            {
+              "text": "چطور",
+              "start": 4.1,
+              "end": 4.56
+            },
+            {
+              "text": "به",
+              "start": 4.56,
+              "end": 4.74
+            },
+            {
+              "text": "تصمیمی",
+              "start": 4.74,
+              "end": 5.5
+            },
+            {
+              "text": "بهتر",
+              "start": 5.5,
+              "end": 6.0
+            },
+            {
+              "text": "می‌رسد؟",
+              "start": 6.0,
+              "end": 6.48
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 1,
+      "groups": [
+        {
+          "start": 7.665,
+          "end": 10.105,
+          "words": [
+            {
+              "text": "در",
+              "start": 7.665,
+              "end": 8.085
+            },
+            {
+              "text": "چشم‌انداز",
+              "start": 8.085,
+              "end": 8.845
+            },
+            {
+              "text": "ای",
+              "start": 8.845,
+              "end": 9.245
+            },
+            {
+              "text": "تو",
+              "start": 9.245,
+              "end": 9.465
+            },
+            {
+              "text": "زد،",
+              "start": 9.465,
+              "end": 10.105
+            }
+          ]
+        },
+        {
+          "start": 10.105,
+          "end": 12.085,
+          "words": [
+            {
+              "text": "شش",
+              "start": 10.105,
+              "end": 10.345
+            },
+            {
+              "text": "بخش",
+              "start": 10.345,
+              "end": 10.685
+            },
+            {
+              "text": "کنار",
+              "start": 10.685,
+              "end": 11.005
+            },
+            {
+              "text": "هم",
+              "start": 11.005,
+              "end": 11.245
+            },
+            {
+              "text": "قرار",
+              "start": 11.245,
+              "end": 11.585
+            },
+            {
+              "text": "می‌گیرند.",
+              "start": 11.585,
+              "end": 12.085
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "groups": [
+        {
+          "start": 13.248,
+          "end": 15.968,
+          "words": [
+            {
+              "text": "مگزین،",
+              "start": 13.248,
+              "end": 14.448
+            },
+            {
+              "text": "برای",
+              "start": 14.448,
+              "end": 14.828
+            },
+            {
+              "text": "مرور",
+              "start": 14.828,
+              "end": 15.228
+            },
+            {
+              "text": "ایده‌ها",
+              "start": 15.228,
+              "end": 15.968
+            }
+          ]
+        },
+        {
+          "start": 15.968,
+          "end": 16.828,
+          "words": [
+            {
+              "text": "و",
+              "start": 15.968,
+              "end": 16.068
+            },
+            {
+              "text": "تحلیل‌ها.",
+              "start": 16.068,
+              "end": 16.828
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "groups": [
+        {
+          "start": 17.998,
+          "end": 21.318,
+          "words": [
+            {
+              "text": "لایبرری،",
+              "start": 17.998,
+              "end": 19.298
+            },
+            {
+              "text": "برای",
+              "start": 19.298,
+              "end": 19.758
+            },
+            {
+              "text": "جست‌وجوی",
+              "start": 19.758,
+              "end": 20.518
+            },
+            {
+              "text": "منابع",
+              "start": 20.518,
+              "end": 21.318
+            }
+          ]
+        },
+        {
+          "start": 21.318,
+          "end": 22.198,
+          "words": [
+            {
+              "text": "و",
+              "start": 21.318,
+              "end": 21.438
+            },
+            {
+              "text": "راهنماها.",
+              "start": 21.438,
+              "end": 22.198
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "groups": [
+        {
+          "start": 23.332,
+          "end": 26.072,
+          "words": [
+            {
+              "text": "آکادمی،",
+              "start": 23.332,
+              "end": 24.592
+            },
+            {
+              "text": "برای",
+              "start": 24.592,
+              "end": 24.972
+            },
+            {
+              "text": "آموزش",
+              "start": 24.972,
+              "end": 25.652
+            },
+            {
+              "text": "گام",
+              "start": 25.652,
+              "end": 26.072
+            }
+          ]
+        },
+        {
+          "start": 26.072,
+          "end": 26.412,
+          "words": [
+            {
+              "text": "به",
+              "start": 26.072,
+              "end": 26.232
+            },
+            {
+              "text": "گام.",
+              "start": 26.232,
+              "end": 26.412
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "groups": [
+        {
+          "start": 27.582,
+          "end": 31.062,
+          "words": [
+            {
+              "text": "کلکیولیتورز،",
+              "start": 27.582,
+              "end": 29.162
+            },
+            {
+              "text": "برای",
+              "start": 29.162,
+              "end": 29.862
+            },
+            {
+              "text": "درک",
+              "start": 29.862,
+              "end": 30.302
+            },
+            {
+              "text": "عددها",
+              "start": 30.302,
+              "end": 31.062
+            }
+          ]
+        },
+        {
+          "start": 31.062,
+          "end": 32.062,
+          "words": [
+            {
+              "text": "و",
+              "start": 31.062,
+              "end": 31.342
+            },
+            {
+              "text": "سناریوها.",
+              "start": 31.342,
+              "end": 32.062
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "groups": [
+        {
+          "start": 33.207,
+          "end": 35.267,
+          "words": [
+            {
+              "text": "ای",
+              "start": 33.207,
+              "end": 33.547
+            },
+            {
+              "text": "آی،",
+              "start": 33.547,
+              "end": 34.287
+            },
+            {
+              "text": "برای",
+              "start": 34.287,
+              "end": 34.687
+            },
+            {
+              "text": "شناخت",
+              "start": 34.687,
+              "end": 35.267
+            }
+          ]
+        },
+        {
+          "start": 35.267,
+          "end": 37.227,
+          "words": [
+            {
+              "text": "کاربردهای",
+              "start": 35.267,
+              "end": 36.275
+            },
+            {
+              "text": "هوش",
+              "start": 36.275,
+              "end": 36.667
+            },
+            {
+              "text": "مصنوعی.",
+              "start": 36.667,
+              "end": 37.227
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 7,
+      "groups": [
+        {
+          "start": 38.373,
+          "end": 40.673,
+          "words": [
+            {
+              "text": "سولوشنز،",
+              "start": 38.373,
+              "end": 39.673
+            },
+            {
+              "text": "برای",
+              "start": 39.673,
+              "end": 40.073
+            },
+            {
+              "text": "کاوش",
+              "start": 40.073,
+              "end": 40.673
+            }
+          ]
+        },
+        {
+          "start": 40.673,
+          "end": 42.313,
+          "words": [
+            {
+              "text": "راهکارهای",
+              "start": 40.673,
+              "end": 41.613
+            },
+            {
+              "text": "کسب‌وکار.",
+              "start": 41.613,
+              "end": 42.313
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 8,
+      "groups": [
+        {
+          "start": 43.457,
+          "end": 46.357,
+          "words": [
+            {
+              "text": "برای",
+              "start": 43.457,
+              "end": 44.017
+            },
+            {
+              "text": "پیدا",
+              "start": 44.017,
+              "end": 44.397
+            },
+            {
+              "text": "کردن",
+              "start": 44.397,
+              "end": 44.917
+            },
+            {
+              "text": "نقطهٔ",
+              "start": 44.917,
+              "end": 45.477
+            },
+            {
+              "text": "شروع،",
+              "start": 45.477,
+              "end": 46.357
+            }
+          ]
+        },
+        {
+          "start": 46.357,
+          "end": 47.757,
+          "words": [
+            {
+              "text": "به",
+              "start": 46.357,
+              "end": 46.497
+            },
+            {
+              "text": "سایت",
+              "start": 46.497,
+              "end": 47.037
+            },
+            {
+              "text": "ای",
+              "start": 47.037,
+              "end": 47.497
+            },
+            {
+              "text": "تو",
+              "start": 47.497,
+              "end": 47.757
+            }
+          ]
+        },
+        {
+          "start": 47.757,
+          "end": 48.877,
+          "words": [
+            {
+              "text": "زد",
+              "start": 47.757,
+              "end": 48.097
+            },
+            {
+              "text": "سر",
+              "start": 48.097,
+              "end": 48.357
+            },
+            {
+              "text": "بزنید.",
+              "start": 48.357,
+              "end": 48.877
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "ctaButton": "از سایت دیدن کنید",
+  "ctaUrl": "AtoZfnb.info"
+}
